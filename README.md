@@ -48,7 +48,7 @@ Most "HUD" demos are dashboards with a dark theme. SENTINEL is built the way a r
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/sentinel-hud.git
+git clone https://github.com/aj-elyoussef/sentinel-hud.git
 cd sentinel-hud
 npm install
 npm run dev            # → http://localhost:5173
